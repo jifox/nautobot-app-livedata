@@ -9,6 +9,12 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Major features or milestones
 - Changes to compatibility with Nautobot and/or other apps, libraries etc.
 
+## [v3.0.9 (2026-12-09)](https://github.com/jifox/nautobot-app-livedata.git/releases/tag/v3.0.9)
+
+### Changed
+
+- Aligned the development, docs, linting and testing dependencies (`ruff`, `pylint`, `coverage`, MkDocs, `towncrier`) with the versions pinned by Nautobot 3.3.0, and re-locked dependencies including `nautobot` 3.3.0.
+
 ## [v3.0.8 (2026-11-11)](https://github.com/jifox/nautobot-app-livedata.git/releases/tag/v3.0.8)
 
 ### Changed
